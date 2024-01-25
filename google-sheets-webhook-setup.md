@@ -1,6 +1,8 @@
 # Trigger
 Choose which function to run: handleChangeOrEdit
+
 Select event source: From spreadsheet
+
 Select event type: On edit
 
 # Script Properties
